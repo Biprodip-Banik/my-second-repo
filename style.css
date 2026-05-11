@@ -1,0 +1,24 @@
+
+li:last-child{
+      color: aquamarine;
+}
+li:nth-child(2n){
+    color: aqua;
+}
+.heading:hover{
+    border-radius: 100px ;
+}
+
+h1:hover{
+    color: beige;
+    border: 2px  solid coral;
+    background-color: bisque;
+    color: blue;
+}
+h1::before{
+    content: "GOLAP " ;
+}
+h1::after{
+    content: " 55";
+}
+    
